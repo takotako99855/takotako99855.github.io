@@ -300,8 +300,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年11月29日 18時54分（JST）";
-      var NEXT_CHECK = "2026年11月29日 19時54分（JST）";
+      var LAST_CHECKED = "2026年11月29日 19時53分（JST）";
+      var NEXT_CHECK = "2026年11月29日 20時53分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -404,7 +404,7 @@
         { name:"ラプラス・ダークネス", branch:"JP", kind:"デビュー記念日（5周年）", m:11, d:26, liveKind:"anniversary", liveTitle:"holoX 5周年記念配信", liveDate:"2026-11-26", liveUrl:"https://www.youtube.com/watch?v=6OQlvwxsxnI" },
         { name:"鷹嶺ルイ", branch:"JP", kind:"デビュー記念日", m:11, d:27, liveKind:"anniversary", liveTitle:"holoX 5周年記念配信", liveDate:"2026-11-27", liveUrl:"https://www.youtube.com/watch?v=vkRqjfp0qWc" },
         { name:"博衣こより", branch:"JP", kind:"デビュー記念日", m:11, d:28, liveKind:"anniversary", liveTitle:"5周年記念配信「#博衣こより5周年ガンダムロケ」スペシャルロケ映像プレミア", liveDate:"2026-11-28", liveUrl:"https://www.youtube.com/watch?v=tgE4n3G6Va4" },
-        { name:"風真いろは", branch:"JP", kind:"デビュー記念日", m:11, d:30 },
+        { name:"風真いろは", branch:"JP", kind:"デビュー記念日", m:11, d:30, liveKind:"anniversary", liveTitle:"【#風真いろは5周年】今年こそご褒美!?癒しの京都旅📍告知＆ゲストあり", liveDate:"2026-11-30", liveUrl:"https://www.youtube.com/watch?v=h3kj5JMZg88" },
         { name:"大神ミオ", branch:"JP", kind:"デビュー記念日", m:12, d:7, liveKind:"anniversary", liveTitle:"8周年記念3Dライブ", liveDate:"2026-12-07", liveUrl:"https://x.com/ookamimio/status/2124085392907567376" },
         { name:"天音かなた", branch:"JP", kind:"デビュー記念日", m:12, d:27 },
         { name:"角巻わため", branch:"JP", kind:"デビュー記念日", m:12, d:29 },
@@ -618,7 +618,7 @@
         { date:d(2026,11,29), type:"live", cat:"event", branch:"jp", pri:false, title:"ReGLOSS AR LIVE「X-ReCHORD」", who:"ReGLOSS", venue:"ARオンラインライブ", note:"9/12に公式発表されたAR演出のオンラインライブ。" },
         { date:d(2026,11,29), type:"live", cat:"event", branch:"jp", pri:false, title:"すごろく運試しバトル・ラミィパーティ", who:"雪花ラミィ", venue:"", note:"20:00 JST〜。超超超超重大告知あり。出演：桃鈴ねね、獅白ぼたん、尾丸ポルカ。", stream:"https://www.youtube.com/live/ocQwylHbh9w", src:"https://x.com/hololivetv/status/2126277356935389309", srcLabel:"出典ポスト" },
         { date:d(2026,11,29), type:"live", cat:"event", branch:"en", pri:true, title:"Shattered Legends パネル＆スクリーニング（DreamHack Stockholm 2026）", who:"森カリオペ、ネリッサ・レイヴンクロフト", venue:"", note:"2026年11月29日 15:30 CET（23:30 JST）開催。DreamHack Stockholm 2026での「Shattered Legends」パネル＆スクリーニング。", src:"https://dreamhack.com/stockholm/hololive/", srcLabel:"公式ページ" },
-        { date:d(2026,11,30), type:"live", cat:"anniversary", branch:"jp", pri:false, title:"holoX 5周年記念配信", who:"風真いろは", venue:"", note:"20:00〜。5周年記念配信ウィーク。2026年11月19日のholoXオフコラボ配信で告知。専用待機所はまだ無いため、告知配信のURLを出典として表示。", src:"https://www.youtube.com/watch?v=t6BO3oyVbqE", srcLabel:"出典（告知配信）" },
+        { date:d(2026,11,30), type:"live", cat:"anniversary", branch:"jp", pri:false, title:"【#風真いろは5周年】今年こそご褒美!?癒しの京都旅📍告知＆ゲストあり", who:"風真いろは", venue:"", note:"20:00〜。5周年記念配信ウィーク。癒しの京都旅ロケ動画の同時視聴＋告知＆ゲストあり（ゲスト：ラプラス・ダークネス、鷹嶺ルイ、博衣こより）。2026年11月19日のholoXオフコラボ配信で告知。", src:"https://www.youtube.com/watch?v=h3kj5JMZg88", srcLabel:"待機所" },
         { date:d(2026,12,1),  type:"live", cat:"event", branch:"en", pri:true,  title:"ハコス・ベールズ 1stライブ「REGALIA」", who:"ハコス・ベールズ（ゲスト：常闇トワ）", venue:"東京（詳細は公式告知で確認）", note:"ベールズ初のソロライブに、トワ様がゲスト出演決定。" },
         { date:d(2026,12,1),  type:"live", cat:"event", branch:"en", pri:false, title:"ハコス・ベールズ 1st Concert「REGALIA」ライブビューイング（映画館生中継）", who:"ハコス・ベールズ", venue:"", note:"12/1 18:30 JST、台湾・韓国・香港・マレーシア・タイ・オーストラリアの映画館で生中継するライブビューイング。Kanadevia Hallでの本公演（既存カードあり）とは別枠の映画館上映。", site:"https://regalia.hololivepro.com/news/05/", siteLabel:"詳細", site2:"https://www.liveviewing.com/hakos-baelz-1st-concert-regalia-live-viewing-in-cinemas", site2Label:"チケット", src:"https://x.com/hololive_En/status/2122540287113281914", srcLabel:"出典ポスト" },
         { date:d(2026,12,1), type:"live", cat:"anniversary", branch:"jp", pri:true, title:"holoX 5周年記念 カラオケ大会", who:"秘密結社holoX（ラプラス・ダークネス、鷹嶺ルイ、博衣こより、風真いろは）", venue:"", note:"20:00〜。5周年記念配信ウィーク最終日。大告知あり。2026年11月19日のholoXオフコラボ配信で告知。専用待機所はまだ無いため、告知配信のURLを出典として表示。", src:"https://www.youtube.com/watch?v=t6BO3oyVbqE", srcLabel:"出典（告知配信）" },
