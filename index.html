@@ -300,8 +300,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年12月1日 19時49分（JST）";
-      var NEXT_CHECK = "2026年12月1日 20時49分（JST）";
+      var LAST_CHECKED = "2026年12月1日 20時51分（JST）";
+      var NEXT_CHECK = "2026年12月1日 21時51分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -457,7 +457,7 @@
         { name:"アユンダ・リス", branch:"ID", kind:"デビュー記念日", m:4, d:10 },
         { name:"ムーナ・ホシノヴァ", branch:"ID", kind:"デビュー記念日", m:4, d:11 },
         { name:"アイラニ・イオフィフティーン", branch:"ID", kind:"デビュー記念日", m:4, d:12 },
-        { name:"クレイジー・オリー", branch:"ID", kind:"デビュー記念日", m:12, d:4 },
+        { name:"クレイジー・オリー", branch:"ID", kind:"デビュー記念日", m:12, d:4, liveKind:"anniversary", liveTitle:"OLLIEPALOOZA - L2D Concert", liveDate:"2026-12-04", liveUrl:"https://www.youtube.com/watch?v=M9yhoQhblEQ" },
         { name:"アーニャ・メルフィッサ", branch:"ID", kind:"デビュー記念日", m:12, d:5 },
         { name:"パヴォリア・レイネ", branch:"ID", kind:"デビュー記念日", m:12, d:6 }
       ];
@@ -625,6 +625,7 @@
         { date:d(2026,12,1),  type:"song", branch:"jp", pri:false, title:"「カイセイノウタ」リリース", who:"風真いろは", venue:"", note:"新オリジナル曲。2026年12月1日に配信開始。hololive RECORDS提供の公式音源動画がYouTubeで公開されています。MVは未確認のため掲載していません。", site:"https://www.youtube.com/watch?v=fjWpdmF5SoE", siteLabel:"公式音源動画（YouTube）", src:"https://x.com/kazamairohach/status/2127426950113448391", srcLabel:"出典ポスト" },
         { date:d(2026,12,2),  type:"song", branch:"jp", pri:false, title:"2ndアルバム『Chemical Spark』リリース", who:"博衣こより", venue:"", note:"理系女子（リケジョ）がコンセプトの初の全国流通アルバム。書き下ろし新曲『ピンクになっちゃえ』（jon-YAKITORY）ほか、『爆ラブ＋ケミストリー』『管制塔より』『NaN GAME』などを収録。12/22の1stライブ『Dream Spark』と連動したリリース。公式クロスフェード動画も公開中。", yt:"https://www.youtube.com/watch?v=hXHc-Fg-pak", src:"https://www.mapion.co.jp/news/release/000001268.000030268-all/", srcLabel:"出典（PR TIMES）" },
         { date:d(2026,12,4), type:"live", cat:"event", branch:"jp", pri:false, title:"ホロドリステージ in AGF Korea 2026", who:"ロボ子さん、AZKi、白銀ノエル、ラプラス・ダークネス、音乃瀬奏、轟はじめ", venue:"KINTEX（韓国）", note:"韓国・KINTEXで開催されるAnime×Game Festival 2026に『hololive Dreams（ホロドリ）』ブースが出展し、3日間にわたりホロドリステージを実施。12月4日：ロボ子さん、AZKi／12月5日：白銀ノエル、ラプラス・ダークネス／12月6日：音乃瀬奏、轟はじめ。各日14:00〜、ホロドリ公式YouTubeチャンネルでライブ配信予定。開催期間は2026年12月4日（金）〜6日（日）。", src:"https://gamebiz.jp/news/435994", srcLabel:"出典記事" },
+        { date:d(2026,12,4), type:"live", cat:"anniversary", branch:"id", pri:false, title:"OLLIEPALOOZA - L2D Concert（クレイジー・オリー 6周年記念L2Dコンサート・ゲスト30名以上）", who:"クレイジー・オリー", venue:"", note:"2026年12月4日 19:00 WIB（日本時間21:00〜）開演。デビュー6周年を記念する配信のみのL2Dコンサート。ゲスト30名以上が出演予定。YouTube待機所のタイトル「【OLLIEPALOOZA - L2D Concert】 CELEBRATING MY 6th ANNIVERSARY!!」で確認済み。出典は本人ポスト（2026年12月1日）および hololive Indonesia 公式ポスト。", stream:"https://www.youtube.com/watch?v=M9yhoQhblEQ", src:"https://x.com/kureijiollie/status/2127726881516708233", srcLabel:"出典ポスト", src2:"https://x.com/hololive_Id/status/2127719433669894524", src2Label:"出典ポスト（hololive Indonesia公式）" },
         { date:d(2026,12,5),  type:"live", cat:"event", branch:"jp", pri:false, title:"hololive RECORDS DJ NIGHT", who:"hololive RECORDS", venue:"", note:"FC会員は抽選で無料招待。" },
         { date:d(2026,12,6), type:"live", cat:"event", branch:"jp", pri:false, title:"星街すいせい×『名探偵プリキュア！』スペシャルライブ映像（コラボ動画・12/6 17:00公開）", who:"星街すいせい", venue:"", note:"2026年12月6日 17:00公開のコラボ動画。星街すいせい公式YouTubeとプリキュア公式YouTubeの両チャンネルで公開。2026年11月29日にプリキュア公式YouTube「名探偵プリキュア！はなまるクリスマス情報局」で発表。同発表には12月5日21:05からのNHKラジオ『ぶいあーる！』コラボ回も含まれる。配信のみのスペシャルライブ映像のため種別は「ライブ・イベント」（記念ライブではない）。", src:"https://news.denfaminicogamer.jp/news/261129b", srcLabel:"出典記事" },
         { date:d(2026,12,7), type:"live", cat:"anniversary", branch:"jp", pri:false, title:"8周年記念3Dライブ", who:"大神ミオ", venue:"", note:"20:00 JST開演。大神ミオチャンネルでの配信のみの3Dライブ。デビュー8周年（12月7日）の記念ライブ。ゲストは後日発表予定。", src:"https://x.com/ookamimio/status/2124085392907567376", srcLabel:"出典ポスト" },
