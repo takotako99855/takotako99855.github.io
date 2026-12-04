@@ -300,8 +300,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年12月4日 10時52分（JST）";
-      var NEXT_CHECK = "2026年12月4日 11時52分（JST）";
+      var LAST_CHECKED = "2026年12月4日 11時51分（JST）";
+      var NEXT_CHECK = "2026年12月4日 12時51分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -655,6 +655,7 @@
         { date:d(2027,1,1), type:"live", cat:"event", branch:"jp", pri:false, title:"ホロライブ × ららぽーと コラボ「#ほろぽ～と 2027」", who:"ホロライブ（11名・角巻わため中心）", venue:"", note:"開催期間は2027年1月1日〜1月21日。2027年はひつじ年。角巻わためを中心に総勢11人のタレントが登場。各タレントの新年ご挨拶動画の放映やポップアップストア、館内コラボなど。", src:"https://x.com/hololivetv/status/2128655527408550243", srcLabel:"出典ポスト" },
         { date:d(2027,1,3), type:"live", cat:"event", branch:"jp", pri:true, title:"「X物語 -バツモノガタリ-」展", who:"ラプラス・ダークネス、鷹嶺ルイ、博衣こより、風真いろは（秘密結社holoX）", venue:"渋谷BEAMギャラリー", note:"〈物語〉シリーズ×秘密結社holoXのコラボ展示。会期は2027年1月3日（日）〜1月22日（金）。チケットはe+で通常1,100円／特別2,750円（税込）。一次抽選は11月25日（水）19:00〜12月3日（木）23:59（結果発表12月8日）、二次抽選は12月11日〜12月16日、一般販売は12月23日19:00から。発表は2026年11月11日で、遅れての追加です。", src:"https://www.holoxmonogatari.com/", srcLabel:"公式サイト" },
         { date:d(2027,1,9), type:"live", cat:"event", branch:"id", pri:false, title:"hololive Meet Japan Habba 2027（ベスティア・ゼータ、クレイジー・オリー出演・インド・ベンガルール）", who:"ベスティア・ゼータ、クレイジー・オリー", venue:"Chamara Vajra, Palace Grounds, Bengaluru（インド・ベンガルール）", note:"インド・ベンガルールで開催される「Japan Habba 2027」（hololive Meet）にベスティア・ゼータとクレイジー・オリーが出演。クレイジー・オリーの出演は後日追加発表された。現地開催のイベントのため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://japanhabba.org/", siteLabel:"公式サイト", src:"https://x.com/japanhabba_blr/status/2127711810233278953", srcLabel:"出典ポスト", src2:"https://x.com/kureijiollie/status/2128087870477156408", src2Label:"出典ポスト（クレイジー・オリー出演発表）" },
+        { date:d(2027,1,23), type:"live", cat:"event", branch:"en", pri:false, title:"hololive Concert “Our New Symphony” in Seoul", who:"hololive production", venue:"KBSホール（ソウル・汝矣島）", note:"2027年1月23日〜24日の2公演。生オーケストラによるホロライブ楽曲の演奏を行うオーケストラコンサート。主催はSMG Holdings。チケット予約は2026年12月開始予定（詳細未定）。現地・有料ライブのため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://hololive.hololivepro.com/en/news/20261204-02-27/", siteLabel:"公式ニュース", src:"https://x.com/hololive_En/status/2128671882832453699", srcLabel:"出典ポスト" },
         { date:d(2027,1,27), type:"song", branch:"jp", pri:false, title:"1stアルバム『Fleur de neige』リリース", who:"雪花ラミィ", venue:"", note:"活動7年目にして初の全国流通アルバム。全11曲収録（『明日への境界線』『Fleur』『無敵☆本気だサバイバー！』『Braver』ほか新曲多数）。通常盤3,850円・完全生産限定盤11,000円。発表は2026年10月23日、11月15日の生誕3Dライブ『BE BRAVER』でも正式発表。", src:"https://www.hmv.co.jp/news/article/260804140/", srcLabel:"出典" },
         { date:d(2027,2,6), type:"live", cat:"event", branch:"en", pri:false, title:"hololive OFFICIAL CARD GAME WGP 26-27 (English Edition) Season 1", who:"hololive production", venue:"Westin Anaheim Resort（アナハイム、カリフォルニア、USA）", note:"英語版初のWGP。チェックイン 9:00 AM (PT)。現地開催のカードゲーム大会のため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://en.hololive-official-cardgame.com/events_detail/wgp26-27/", siteLabel:"公式イベントページ", src:"https://x.com/hololive_En/status/2123967132358861250", srcLabel:"出典ポスト" },
         { date:d(2027,2,13), type:"live", cat:"event", branch:"jp", pri:false, title:"AyaFubuMi 1st Live「百花繚乱あやふぶみ」", who:"いろはにほへっと あやふぶみ（白上フブキ、百鬼あやめ、大神ミオ）", venue:"有明アリーナ", note:"ユニット「いろはにほへっと あやふぶみ」初のワンマンライブ。2DAYS開催：DAY1 2027年2月13日（土）「-陽花の宴-」／DAY2 2027年2月14日（日）「-月華の宴-」。両日とも開場16:30／開演18:00。現地・有料ライブのため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://hyakka-ryoran-ayafubumi.hololivepro.com", src:"https://hololive.hololivepro.com/news/20261113-01-420/", srcLabel:"出典" },
