@@ -300,8 +300,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年12月9日 13時49分（JST）";
-      var NEXT_CHECK = "2026年12月9日 14時49分（JST）";
+      var LAST_CHECKED = "2026年12月9日 14時46分（JST）";
+      var NEXT_CHECK = "2026年12月9日 15時46分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -370,7 +370,7 @@
         { name:"姫森ルーナ", branch:"JP", kind:"誕生日", m:10, d:10 },
         { name:"雪花ラミィ", branch:"JP", kind:"誕生日", m:11, d:15, liveKind:"birthday", liveTitle:"生誕3Dライブ『BE BRAVER— 軌跡の先、光輝の彼方へ —』", liveDate:"2026-11-15", liveUrl:"https://www.youtube.com/watch?v=pnIli_xfMzc" },
         { name:"白銀ノエル", branch:"JP", kind:"誕生日", m:11, d:24, liveKind:"birthday", liveTitle:"【#白銀ノエル生誕祭2026】誕生日パーティー（カラオケ採点）", liveDate:"2026-11-24", liveUrl:"https://www.youtube.com/watch?v=S9WBVmRt_h8" },
-        { name:"百鬼あやめ", branch:"JP", kind:"誕生日", m:12, d:13 },
+        { name:"百鬼あやめ", branch:"JP", kind:"誕生日", m:12, d:13, liveKind:"birthday", liveTitle:"百鬼あやめ生誕祭2026 3Dライブ（2027年2月24日に変更・開始時刻未発表）", liveDate:"2027-02-24", liveUrl:"https://x.com/nakiriayame/status/2130530407489937478" },
         /* ----- JP debut anniversaries ----- */
         { name:"常闇トワ", branch:"JP", kind:"デビュー記念日（7周年）", m:1, d:3 },
         { name:"姫森ルーナ", branch:"JP", kind:"デビュー記念日", m:1, d:4 },
@@ -675,6 +675,7 @@
         { date:d(2027,1,23), type:"live", cat:"event", branch:"en", pri:false, title:"hololive Concert “Our New Symphony” in Seoul", who:"hololive production", venue:"KBSホール（ソウル・汝矣島）", note:"2027年1月23日〜24日の2公演。生オーケストラによるホロライブ楽曲の演奏を行うオーケストラコンサート。主催はSMG Holdings。チケット予約は2026年12月開始予定（詳細未定）。現地・有料ライブのため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://hololive.hololivepro.com/en/news/20261204-02-27/", siteLabel:"公式ニュース", src:"https://x.com/hololive_En/status/2128671882832453699", srcLabel:"出典ポスト" },
         { date:d(2027,1,27), type:"song", branch:"jp", pri:false, title:"1stアルバム『Fleur de neige』リリース", who:"雪花ラミィ", venue:"", note:"活動7年目にして初の全国流通アルバム。全11曲収録（『明日への境界線』『Fleur』『無敵☆本気だサバイバー！』『Braver』ほか新曲多数）。通常盤3,850円・完全生産限定盤11,000円。発表は2026年10月23日、11月15日の生誕3Dライブ『BE BRAVER』でも正式発表。", src:"https://www.hmv.co.jp/news/article/260804140/", srcLabel:"出典" },
         { date:d(2027,2,10), type:"song", branch:"jp", pri:false, title:"「Zer0 Grav1ty」CD発売", who:"Midnight Grand Orchestra（星街すいせい×TAKU INOUE）feat.「••••••-」", venue:"", note:"TVアニメ『メラ×デス 死神と僕の異常な恋』（2027年1月5日放送開始）オープニング主題歌。Midnight Grand Orchestra初のフィーチャリング楽曲で、客演アーティストは後日発表。CDには「星街すいせい ver.」をCD限定収録（配信予定なし）。", site:"https://www.youtube.com/watch?v=2RWXwvhXWNs", siteLabel:"OP先行試聴PV（YouTube）", src:"https://realsound.jp/2026/12/post-2603348.html", srcLabel:"出典記事（Real Sound）" },
+        { date:d(2027,2,24), type:"live", cat:"birthday", branch:"jp", pri:false, title:"百鬼あやめ生誕祭2026 3Dライブ（2027年2月24日に変更・開始時刻未発表）", who:"百鬼あやめ", venue:"", note:"誕生日（12月13日）の生誕祭3Dライブについて、あやふぶみライブやfes、私情の兼ね合いにより運営と相談した上で、開催日を2027年2月24日に変更すると本人が2026年12月9日に発表した。開始時刻とYouTube待機所URLは未発表。", src:"https://x.com/nakiriayame/status/2130530407489937478", srcLabel:"出典ポスト" },
         { date:d(2027,2,24), type:"song", branch:"jp", pri:false, title:"3rd Album『WOLFMARE』発売決定（全11曲・予約受付開始）", who:"大神ミオ", venue:"", note:"3rdアルバム。2027年2月24日（水）発売予定。全11曲収録（「光の礫」「狼煙」「ビギナーズ・ハイ」「イニミニまいご」など。4曲目は未公開）。2026年12月7日から予約受付開始。完全生産限定盤は9,900円。CD到着前にデジタル配信予定。2026年12月7日の8周年記念3Dライブ「WOLF DREAM」の重大告知として発表された。", site:"https://shop.hololivepro.com/products/ookamimio_3rdalbum_wolfmare_limited", siteLabel:"公式ショップ", src:"https://x.com/ookamimio/status/2129909538321215917", srcLabel:"出典ポスト" },
         { date:d(2027,2,6), type:"live", cat:"event", branch:"en", pri:false, title:"hololive OFFICIAL CARD GAME WGP 26-27 (English Edition) Season 1", who:"hololive production", venue:"Westin Anaheim Resort（アナハイム、カリフォルニア、USA）", note:"英語版初のWGP。チェックイン 9:00 AM (PT)。現地開催のカードゲーム大会のため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://en.hololive-official-cardgame.com/events_detail/wgp26-27/", siteLabel:"公式イベントページ", src:"https://x.com/hololive_En/status/2123967132358861250", srcLabel:"出典ポスト" },
         { date:d(2027,2,13), type:"live", cat:"event", branch:"jp", pri:false, title:"AyaFubuMi 1st Live「百花繚乱あやふぶみ」", who:"いろはにほへっと あやふぶみ（白上フブキ、百鬼あやめ、大神ミオ）", venue:"有明アリーナ", note:"ユニット「いろはにほへっと あやふぶみ」初のワンマンライブ。2DAYS開催：DAY1 2027年2月13日（土）「-陽花の宴-」／DAY2 2027年2月14日（日）「-月華の宴-」。両日とも開場16:30／開演18:00。現地・有料ライブのため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://hyakka-ryoran-ayafubumi.hololivepro.com", src:"https://hololive.hololivepro.com/news/20261113-01-420/", srcLabel:"出典" },
