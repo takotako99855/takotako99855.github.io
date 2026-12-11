@@ -300,8 +300,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年12月12日 2時51分（JST）";
-      var NEXT_CHECK = "2026年12月12日 3時51分（JST）";
+      var LAST_CHECKED = "2026年12月12日 3時53分（JST）";
+      var NEXT_CHECK = "2026年12月12日 4時53分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -676,6 +676,7 @@
         { date:d(2026,12,24), type:"live", cat:"event", branch:"jp", pri:false, title:"ホロライブ3期生 × V-SQUARE「hololive Korean Neon Street」", who:"ホロライブ3期生", venue:"V-SQUARE（ロッテシネマ建大入口3階、ソウル）", note:"ソウル・V-SQUARE（ロッテシネマ建大入口3階）での3期生コラボ（ポップアップストア／コラボカフェ）。会期は2026年12月24日（木）〜2027年1月17日（日）、11:00〜20:00。追加情報は順次発表予定。", src:"https://x.com/hololive_En/status/2130588275761189248", srcLabel:"出典ポスト", src2:"https://x.com/v_square_kr/status/2129848385071128990", src2Label:"出典ポスト（V-SQUARE公式）" },
         { date:d(2026,12,23), type:"song", branch:"jp", pri:false, title:"シングルCD「リスポーン!!」（3曲入り・12/23発売）", who:"角巻わため", venue:"", note:"TVアニメ『凶乱令嬢ニア・リストン』OPテーマ「リスポーン!!」のシングルCD。表題曲に加え、カップリング曲「WAYWARD」「たいくつ♡ロマンティカ feat.ニア・リストン」を収録。表題曲の先行配信・MV公開（2026年10月7日）の既掲載カードとは別に、CDシングルとしての発売です。発表（予約開始）は2026年9月24日。", yt:"https://www.youtube.com/watch?v=yhJ1yAqATmQ", src:"https://www.hmv.co.jp/news/article/260911145/", srcLabel:"出典記事" },
         { date:d(2026,12,11), type:"song", branch:"jp", pri:false, title:"「ただいま おかえり 帰れる場所」（ガンダム×ホロライブプロダクション 第1章オリジナルコラボ楽曲）", who:"宝鐘マリン、兎田ぺこら、輪堂千速", venue:"", note:"ガンダム×ホロライブプロダクション 第1章オリジナルコラボ楽曲。2026年12月11日0時より販売・配信開始。MV全編は2026年12月26日公開予定。本日（12月10日）MV予告映像が公開された。Lyrics＆Music：前山田健一、Arrangement：藤原燈太。MVのYouTube URLは12月26日の公開後に追記予定。", site:"https://gundam-official.com/feature/ghl/", siteLabel:"公式コラボページ", src:"https://x.com/gundam_info/status/2131011062359355658", srcLabel:"出典ポスト" },
+        { date:d(2026,12,12), type:"song", branch:"en", pri:true, title:"「Fear and Hope」リリース", who:"ネリッサ・レイヴンクロフト", venue:"", note:"hololive RECORDSから配信開始された新シングル。Critical Role × hololive「Shattered Legends」のテーマ曲のフルバージョンで、Instrumentalを含む2曲収録。2026年12月12日に配信開始。YouTubeでは hololive RECORDS 提供の音源動画が公開されています。", yt:"https://www.youtube.com/watch?v=l-FDLzCE0Jw", ytLabel:"YouTube音源動画", src:"https://www.instagram.com/p/Dg0AH_djCsH/", srcLabel:"出典ポスト", src2:"https://www.vilife.net/en/a/nerissa-ravencroft-releases-new-single-fear-and-hope", src2Label:"出典記事" },
         { date:d(2026,12,25), type:"live", cat:"event", branch:"jp", pri:false, title:"「ホロドリ」東京駅一番街スペシャルイベント（JR東海「推し旅」コラボ）", who:"ホロライブ", venue:"", note:"2026年12月25日（金）〜2027年1月7日（木）、東京駅一番街をジャックするスペシャルイベント。限定ポップアップストアの設置やデジタルスタンプラリーなどを実施。詳細は後日発表。11月20日の「hololive Next」第2回で発表。", src:"https://game.watch.impress.co.jp/docs/news/2158376.html", srcLabel:"出典記事" },
         { date:d(2026,12,26), type:"live", cat:"event", branch:"jp", pri:false, title:"「COUNTDOWN JAPAN 26/27」出演", who:"星街すいせい", venue:"幕張メッセ", note:"年末フェスへの出演決定。チケット先行受付中。" },
         { date:d(2026,12,26), type:"live", cat:"event", branch:"jp", pri:true, title:"とちぎeスポーツフェスタ2026 ステージイベントにゲスト出演（ライトキューブ宇都宮）", who:"ラプラス・ダークネス", venue:"ライトキューブ宇都宮", note:"とちぎ未来大使として、12月26日（土）にライトキューブ宇都宮で開催される「とちぎeスポーツフェスタ2026」のステージイベントにゲスト出演。主催者のポストでゲスト解禁され、ラプラス・ダークネス本人がリポストした。", src:"https://x.com/tochigi_esf/status/2128424607979823261", srcLabel:"出典ポスト" },
@@ -756,7 +757,7 @@
         var linksHtml = "";
         if (it.yt || it.stream || it.stream2 || it.src || it.src2 || it.src3 || it.src4 || it.src5 || it.src6 || it.site || it.site2) {
           linksHtml = '<div class="links">';
-          if (it.yt) linksHtml += '<div class="link-row"><span class="link-label">YouTube MV</span><a class="link-url" href="' + it.yt + '" target="_blank" rel="noopener">' + it.yt + '</a></div>';
+          if (it.yt) linksHtml += '<div class="link-row"><span class="link-label">' + (it.ytLabel || "YouTube MV") + '</span><a class="link-url" href="' + it.yt + '" target="_blank" rel="noopener">' + it.yt + '</a></div>';
           if (it.stream) linksHtml += '<div class="link-row"><span class="link-label stream">配信</span><a class="link-url" href="' + it.stream + '" target="_blank" rel="noopener">' + it.stream + '</a></div>';
           if (it.stream2) linksHtml += '<div class="link-row"><span class="link-label stream">' + (it.stream2Label || "配信") + '</span><a class="link-url" href="' + it.stream2 + '" target="_blank" rel="noopener">' + it.stream2 + '</a></div>';
           if (it.site) linksHtml += '<div class="link-row"><span class="link-label">' + (it.siteLabel || "特設サイト") + '</span><a class="link-url" href="' + it.site + '" target="_blank" rel="noopener">' + it.site + '</a></div>';
