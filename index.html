@@ -153,15 +153,16 @@
       .legend .sw.anniv{background:var(--gold-soft);border-color:var(--gold)}
       .legend .sw.evt{background:var(--id-soft);border-color:var(--id)}
       .item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
-        padding:15px 17px;display:grid;grid-template-columns:86px 1fr;gap:6px 16px}
+        padding:15px 17px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:6px 16px}
       .item .when{text-align:center;border-right:1px solid var(--line);padding-right:14px}
       .item .when .md{font-size:19px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
       .item .when .dow{font-size:12px;color:var(--ink2);font-weight:700}
       .item .when .rel{font-size:11.5px;margin-top:5px;font-weight:800;color:var(--cyan)}
       .item .when .rel.past{color:var(--ink2)}
-      .item h3{margin:0 0 3px;font-size:16.5px;line-height:1.45;font-weight:800}
+      .item>div{min-width:0}
+      .item h3{margin:0 0 3px;font-size:16.5px;line-height:1.45;font-weight:800;overflow-wrap:anywhere}
       .item h3 .star{color:var(--pink);font-size:13px;vertical-align:2px}
-      .item .meta{font-size:13px;color:var(--ink2)}
+      .item .meta{font-size:13px;color:var(--ink2);overflow-wrap:anywhere}
       .item .meta .venue::before{content:"📍 ";}
       .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
       .tag{font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;letter-spacing:.03em}
@@ -188,7 +189,7 @@
 
       /* ---------- two columns ---------- */
       .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-      @media (max-width:760px){.cols{grid-template-columns:1fr}.item{grid-template-columns:70px 1fr}}
+      @media (max-width:760px){.cols{grid-template-columns:1fr}.item{grid-template-columns:70px minmax(0,1fr)}}
       .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px}
       .panel h3{margin:0 0 4px;font-size:16.5px;font-weight:800}
       .panel .psub{font-size:13px;color:var(--ink2);margin:0 0 12px}
@@ -300,8 +301,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年12月18日 11時49分（JST）";
-      var NEXT_CHECK = "2026年12月18日 12時49分（JST）";
+      var LAST_CHECKED = "2026年12月18日 12時52分（JST）";
+      var NEXT_CHECK = "2026年12月18日 13時52分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -689,6 +690,7 @@
         { date:d(2026,12,22), type:"live", cat:"event", branch:"jp", pri:false, title:"Hakui Koyori 1st Live “Dream Spark”", who:"博衣こより", venue:"東京ガーデンシアター", note:"開場17:30／開演18:30。博衣こより初のソロライブ。12/2の2ndアルバムとあわせて。公式リセール受付（出品・購入）12/9 12:00〜12/14 23:59、当落発表12/17 12:00。", site:"https://dream-spark.hololivepro.com/", site2:"https://l-tike.com/hakuikoyori/", site2Label:"リセール受付", src:"https://prtimes.jp/main/html/rd/p/000001276.000030268.html", srcLabel:"出典（PR TIMES）", src2:"https://x.com/hololivetv/status/2130490113079848960", src2Label:"出典ポスト" },
         { date:d(2026,12,22), type:"live", cat:"event", branch:"jp", pri:false, title:"Hakui Koyori 1st Live “Dream Spark” ライブビューイング（映画館生中継・12/22 18:30 JST）", who:"博衣こより", venue:"", note:"スペシャルゲスト：AZKi、雪花ラミィ。東京ガーデンシアターでの本体ライブの映画館生中継。", src:"https://x.com/LiveViewingEnt/status/2127613665968853343", srcLabel:"出典ポスト" },
         { date:d(2026,12,24), type:"live", cat:"event", branch:"jp", pri:false, title:"ホロライブ3期生 × V-SQUARE「hololive Korean Neon Street」", who:"ホロライブ3期生", venue:"V-SQUARE（ロッテシネマ建大入口3階、ソウル）", note:"ソウル・V-SQUARE（ロッテシネマ建大入口3階）での3期生コラボ（ポップアップストア／コラボカフェ）。会期は2026年12月24日（木）〜2027年1月17日（日）、11:00〜20:00。追加情報は順次発表予定。", src:"https://x.com/hololive_En/status/2130588275761189248", srcLabel:"出典ポスト", src2:"https://x.com/v_square_kr/status/2129848385071128990", src2Label:"出典ポスト（V-SQUARE公式）" },
+        { date:d(2026,12,24), type:"live", cat:"event", branch:"jp", pri:false, title:"クリスマス歌枠リレー（響咲リオナ・虎金妃笑虎主催／大神ミオから引き継ぎ・12/24 16:00〜）", who:"響咲リオナ、虎金妃笑虎（主催）", venue:"", note:"2026年12月24日（木）16:00開始予定。大神ミオから引き継いで響咲リオナ・虎金妃笑虎が主催するクリスマス歌枠リレー。2026年12月17日の配信内で開催と出演メンバー・役割分担が発表された。", src:"https://www.youtube.com/watch?v=VgpX22UmxOw", srcLabel:"出典" },
         { date:d(2026,12,23), type:"song", branch:"jp", pri:false, title:"シングルCD「リスポーン!!」（3曲入り・12/23発売）", who:"角巻わため", venue:"", note:"TVアニメ『凶乱令嬢ニア・リストン』OPテーマ「リスポーン!!」のシングルCD。表題曲に加え、カップリング曲「WAYWARD」「たいくつ♡ロマンティカ feat.ニア・リストン」を収録。表題曲の先行配信・MV公開（2026年10月7日）の既掲載カードとは別に、CDシングルとしての発売です。発表（予約開始）は2026年9月24日。", yt:"https://www.youtube.com/watch?v=yhJ1yAqATmQ", src:"https://www.hmv.co.jp/news/article/260911145/", srcLabel:"出典記事" },
         { date:d(2026,12,11), type:"song", branch:"jp", pri:false, title:"「ただいま おかえり 帰れる場所」（ガンダム×ホロライブプロダクション 第1章オリジナルコラボ楽曲）", who:"宝鐘マリン、兎田ぺこら、輪堂千速", venue:"", note:"ガンダム×ホロライブプロダクション 第1章オリジナルコラボ楽曲。2026年12月11日0時より販売・配信開始。MV全編は2026年12月26日公開予定。本日（12月10日）MV予告映像が公開された。Lyrics＆Music：前山田健一、Arrangement：藤原燈太。MVのYouTube URLは12月26日の公開後に追記予定。", site:"https://gundam-official.com/feature/ghl/", siteLabel:"公式コラボページ", src:"https://x.com/gundam_info/status/2131011062359355658", srcLabel:"出典ポスト" },
         { date:d(2026,12,12), type:"song", branch:"en", pri:true, title:"「Fear and Hope」リリース", who:"ネリッサ・レイヴンクロフト", venue:"", note:"hololive RECORDSから配信開始された新シングル。Critical Role × hololive「Shattered Legends」のテーマ曲のフルバージョンで、Instrumentalを含む2曲収録。2026年12月12日に配信開始。YouTubeでは hololive RECORDS 提供の音源動画が公開されています。", yt:"https://www.youtube.com/watch?v=l-FDLzCE0Jw", ytLabel:"YouTube音源動画", src:"https://www.instagram.com/p/Dg0AH_djCsH/", srcLabel:"出典ポスト", src2:"https://www.vilife.net/en/a/nerissa-ravencroft-releases-new-single-fear-and-hope", src2Label:"出典記事" },
@@ -706,7 +708,7 @@
         { date:d(2027,1,5), type:"song", branch:"jp", pri:false, title:"「超快晴コンティニュー!!」リリース", who:"大空スバル", venue:"", note:"TVアニメ『すだちの魔王城』（2027年1月4日放送開始）のエンディングテーマ。大空スバルのソロアーティストとして初のアニメタイアップ。作詞・作曲・編曲：Aira。2027年1月5日0:00に配信開始（Pre-Add・Pre-Save開始済み）。発表は2026年12月6日。MVは未公開で、楽曲の一部はアニメメインPVで試聴できる。", site:"https://www.youtube.com/watch?v=zhjpTiaaC8U", siteLabel:"アニメメインPV（楽曲の一部試聴可・YouTube）", src:"https://www.pashplus.jp/anime/506156/", srcLabel:"出典記事" },
         { date:d(2027,1,9), type:"live", cat:"event", branch:"id", pri:false, title:"hololive Meet Japan Habba 2027（ベスティア・ゼータ、クレイジー・オリー出演・インド・ベンガルール）", who:"ベスティア・ゼータ、クレイジー・オリー", venue:"Chamara Vajra, Palace Grounds, Bengaluru（インド・ベンガルール）", note:"インド・ベンガルールで開催される「Japan Habba 2027」（hololive Meet）にベスティア・ゼータとクレイジー・オリーが出演。クレイジー・オリーの出演は後日追加発表された。現地開催のイベントのため種別は「ライブ・イベント」（開催形式優先の分類）。", site:"https://japanhabba.org/", siteLabel:"公式サイト", src:"https://x.com/japanhabba_blr/status/2127711810233278953", srcLabel:"出典ポスト", src2:"https://x.com/kureijiollie/status/2128087870477156408", src2Label:"出典ポスト（クレイジー・オリー出演発表）" },
         { date:d(2027,1,17), type:"live", cat:"event", branch:"jp", pri:false, title:"鷹嶺ルイ 1stライブ「REBELLION」みるハコ期間限定配信", who:"鷹嶺ルイ", venue:"", note:"鷹嶺ルイ1stライブ \"REBELLION\"（2026年12月16日開催）のみるハコでの期間限定配信が決定。配信期間は2027年1月17日（日）11:00〜2027年2月28日（日）23:59。", src:"https://x.com/hololivetv/status/2133170513308778513", srcLabel:"出典ポスト" },
-        { date:d(2027,1,23), type:"live", cat:"event", branch:"en", pri:false, title:"hololive Concert “Our New Symphony” in Seoul", who:"hololive production", venue:"KBSホール（ソウル・汝矣島）", note:"2027年1月23日〜24日の2公演。生オーケストラによるホロライブ楽曲の演奏を行うオーケストラコンサート。主催はSMG Holdings。12月11日にDAY1・DAY2のプログラムとチケット日程が発表された（報道による。公式ニュースページは12月12日0時52分確認時点で12月4日版のまま）。開演はDAY1（1月23日・土）17:00、DAY2（1月24日・日）14:00。プログラムには『Shiny Smily Story』『Stellar Stellar』『BLUE CLAPPER』『Howling』『the light』等が含まれ、日によって一部異なる。担当タレントはAZKi、角巻わため、常闇トワ、一伊那尓栖、博衣こより、風真いろは、こぼ・かなえる、ネリッサ・レイヴンクロフトの8名。タレント本人の現地出演はなく、一部楽曲は事前収録ボーカル。チケットはMelon Ticket専売：チケットページは2026年12月15日（火）18:00 KST公開、販売開始は12月18日（金）18:00 KST。海外向けグローバル販売も予定（詳細はページ公開時）。申込前に12月15日公開のチケットページで再確認してください。現地・有料ライブのため種別は『ライブ・イベント』（開催形式優先の分類）。出典記事：https://animenewswire.com/news/hololive-our-new-symphony-in-seoul-program-revealed-tickets-december-18/", site:"https://hololive.hololivepro.com/en/news/20261204-02-27/", siteLabel:"公式ニュース", src:"https://x.com/hololive_En/status/2128671882832453699", srcLabel:"出典ポスト" },
+        { date:d(2027,1,23), type:"live", cat:"event", branch:"en", pri:false, title:"hololive Concert “Our New Symphony” in Seoul", who:"hololive production", venue:"KBSホール（ソウル・汝矣島）", note:"2027年1月23日〜24日の2公演。生オーケストラによるホロライブ楽曲の演奏を行うオーケストラコンサート。主催はSMG Holdings。12月11日にDAY1・DAY2のプログラムとチケット日程が発表された（報道による。公式ニュースページは12月12日0時52分確認時点で12月4日版のまま）。開演はDAY1（1月23日・土）17:00、DAY2（1月24日・日）14:00。プログラムには『Shiny Smily Story』『Stellar Stellar』『BLUE CLAPPER』『Howling』『the light』等が含まれ、日によって一部異なる。担当タレントはAZKi、角巻わため、常闇トワ、一伊那尓栖、博衣こより、風真いろは、こぼ・かなえる、ネリッサ・レイヴンクロフトの8名。タレント本人の現地出演はなく、一部楽曲は事前収録ボーカル。チケットはMelon Ticket専売：チケットページは2026年12月15日（火）18:00 KST公開、販売開始は12月18日（金）18:00 KST。2026年12月18日（金）18:00 KSTよりMelon Ticketで販売開始。韓国版ページ：kko.to/hololive ／ グローバル版ページ：kko.to/hololive_g（2026年12月18日のhololive English公式ポストで案内）。公式ニュースページは同日確認時点で12月4日版のままです。出典ポスト：https://x.com/hololive_En/status/2133766757105959102。現地・有料ライブのため種別は『ライブ・イベント』（開催形式優先の分類）。出典記事：https://animenewswire.com/news/hololive-our-new-symphony-in-seoul-program-revealed-tickets-december-18/", site:"https://hololive.hololivepro.com/en/news/20261204-02-27/", siteLabel:"公式ニュース", src:"https://x.com/hololive_En/status/2128671882832453699", srcLabel:"出典ポスト" },
         { date:d(2027,1,27), type:"song", branch:"jp", pri:false, title:"1stアルバム『Fleur de neige』リリース", who:"雪花ラミィ", venue:"", note:"活動7年目にして初の全国流通アルバム。全11曲収録（『明日への境界線』『Fleur』『無敵☆本気だサバイバー！』『Braver』ほか新曲多数）。通常盤3,850円・完全生産限定盤11,000円。発表は2026年10月23日、11月15日の生誕3Dライブ『BE BRAVER』でも正式発表。", src:"https://www.hmv.co.jp/news/article/260804140/", srcLabel:"出典" },
         { date:d(2027,2,10), type:"song", branch:"jp", pri:false, title:"「Zer0 Grav1ty」CD発売", who:"Midnight Grand Orchestra（星街すいせい×TAKU INOUE）feat.「••••••-」", venue:"", note:"TVアニメ『メラ×デス 死神と僕の異常な恋』（2027年1月5日放送開始）オープニング主題歌。Midnight Grand Orchestra初のフィーチャリング楽曲で、客演アーティストは後日発表。CDには「星街すいせい ver.」をCD限定収録（配信予定なし）。", site:"https://www.youtube.com/watch?v=2RWXwvhXWNs", siteLabel:"OP先行試聴PV（YouTube）", src:"https://realsound.jp/2026/12/post-2603348.html", srcLabel:"出典記事（Real Sound）" },
         { date:d(2027,2,24), type:"live", cat:"birthday", branch:"jp", pri:false, title:"百鬼あやめ生誕祭2026 3Dライブ（2027年2月24日に変更・開始時刻未発表）", who:"百鬼あやめ", venue:"", note:"誕生日（12月13日）の生誕祭3Dライブについて、あやふぶみライブやfes、私情の兼ね合いにより運営と相談した上で、開催日を2027年2月24日に変更すると本人が2026年12月9日に発表した。開始時刻とYouTube待機所URLは未発表。", src:"https://x.com/nakiriayame/status/2130530407489937478", srcLabel:"出典ポスト" },
