@@ -301,8 +301,8 @@
       /* ===== 最終チェック日時／次回チェック日時（単一データ項目） =====
          ページ上部の「最終チェック日時」「次回チェック日時」表示はこれらの値だけから生成されます。
          次回チェック時はこれらの値だけを差し替えてください。 */
-      var LAST_CHECKED = "2026年12月29日 5時57分（JST）";
-      var NEXT_CHECK = "2026年12月29日 6時57分（JST）";
+      var LAST_CHECKED = "2026年12月29日 7時46分（JST）";
+      var NEXT_CHECK = "2026年12月29日 8時46分（JST）";
       var TODAY = new Date(); TODAY.setHours(0,0,0,0);
       var DOW = ["日","月","火","水","木","金","土"];
       document.getElementById("last-checked-value").textContent = LAST_CHECKED;
@@ -333,7 +333,7 @@
         /* ----- JP birthdays ----- */
         { name:"兎田ぺこら", branch:"JP", kind:"誕生日", m:1, d:12 },
         { name:"尾丸ポルカ", branch:"JP", kind:"誕生日", m:1, d:30 },
-        { name:"儒烏風亭らでん", branch:"JP", kind:"誕生日", m:2, d:4 },
+        { name:"儒烏風亭らでん", branch:"JP", kind:"誕生日", m:2, d:4, liveKind:"birthday", liveTitle:"儒烏風亭らでん 生誕ライブ（YouTubeオンライン配信・開始時刻未発表）", liveDate:"2027-02-04", liveUrl:"https://dailysuperchat.com/ja/story/7BnSaEafcDE/" },
         { name:"癒月ちょこ", branch:"JP", kind:"誕生日", m:2, d:14 },
         { name:"アキ・ローゼンタール", branch:"JP", kind:"誕生日", m:2, d:17 },
         { name:"猫又おかゆ", branch:"JP", kind:"誕生日", m:2, d:22 },
@@ -754,7 +754,9 @@
         { date:d(2026,12,26), type:"cover", branch:"jp", pri:false, title:"怪物（YOASOBI カバー・12/26 18:30プレミア公開）", who:"アソビ★まわり隊！（百灯キョーコ、熱千めら、鈴鳴つづり、宙科そぴあ）", venue:"", note:"YOASOBI「怪物」のカバー歌ってみた動画が2026年12月26日（土）18:30にプレミア公開予定です。動画ページのタイトルは「怪物 / アソビ★まわり隊！(cover) 【歌ってみた/ホロライブ 】」です。", yt:"https://www.youtube.com/watch?v=Bz-0fr1EdS8", src:"https://www.youtube.com/watch?v=Bz-0fr1EdS8", srcLabel:"出典（動画ページ）" },
         { date:d(2026,12,27), type:"cover", branch:"jp", pri:false, title:"風のアンセム / 虎金妃笑虎×輪堂千速（FLOW GLOWペア歌ってみた）", who:"虎金妃笑虎、輪堂千速（FLOW GLOW）", venue:"", note:"FLOW GLOWのペア歌ってみた企画（#FGペア歌みた）で、Eve feat. suis from ヨルシカの「風のアンセム」を虎金妃笑虎と輪堂千速のペアがカバー。2026年12月27日（日）19:00にプレミア公開予定。", src:"https://x.com/hololiveFG/status/2135691912510067178", srcLabel:"出典ポスト" },
         { date:d(2026,12,27), type:"cover", branch:"jp", pri:false, title:"僕らは今のなかで / 戌神ころね × 天音かなた(cover)", who:"戌神ころね、天音かなた", venue:"", note:"2026年12月27日（日）21:00に戌神ころね公式YouTubeチャンネルでプレミア公開予定のカバーMV。動画ページの表示タイトルは「僕らは今のなかで / 戌神ころね × 天音かなた(cover)」。", yt:"https://www.youtube.com/watch?v=nJm5yr_f5Qs", src:"https://www.youtube.com/watch?v=nJm5yr_f5Qs", srcLabel:"出典（YouTube待機所）" },
-        { date:d(2026,12,28), type:"cover", branch:"jp", pri:false, title:"めにしゅき♡ラッシュっしゅ! - 尾丸ポルカ/不知火フレア/儒烏風亭らでん/虎金妃笑虎(cover)", who:"尾丸ポルカ、不知火フレア、儒烏風亭らでん、虎金妃笑虎", venue:"", note:"2026年12月28日18:00に尾丸ポルカ公式YouTubeチャンネルで公開されたカバーMV。原曲はゲーム「ウマ娘 プリティーダービー」の「めにしゅき♡ラッシュっしゅ!」。", yt:"https://www.youtube.com/watch?v=Y1OdONXfcjo", src:"https://www.youtube.com/watch?v=Y1OdONXfcjo", srcLabel:"出典（MVページ）" }
+        { date:d(2026,12,28), type:"cover", branch:"jp", pri:false, title:"めにしゅき♡ラッシュっしゅ! - 尾丸ポルカ/不知火フレア/儒烏風亭らでん/虎金妃笑虎(cover)", who:"尾丸ポルカ、不知火フレア、儒烏風亭らでん、虎金妃笑虎", venue:"", note:"2026年12月28日18:00に尾丸ポルカ公式YouTubeチャンネルで公開されたカバーMV。原曲はゲーム「ウマ娘 プリティーダービー」の「めにしゅき♡ラッシュっしゅ!」。", yt:"https://www.youtube.com/watch?v=Y1OdONXfcjo", src:"https://www.youtube.com/watch?v=Y1OdONXfcjo", srcLabel:"出典（MVページ）" },
+        { date:d(2027,2,4), type:"live", cat:"birthday", branch:"jp", pri:false, title:"儒烏風亭らでん 生誕ライブ（YouTubeオンライン配信）", who:"儒烏風亭らでん", venue:"", note:"2027年2月4日開催予定。2026年12月28日の配信で発表。例年のスタジオではなく場所未公表の「とある場所」からYouTubeでオンライン配信し、当日のゲストの中から出演者がいる。開始時刻と待機所URLは未発表。", src:"https://dailysuperchat.com/ja/story/7BnSaEafcDE/", srcLabel:"出典記事" },
+        { date:d(2027,2,7), type:"live", cat:"event", branch:"jp", pri:false, title:"儒烏風亭らでん 1stトークショー at 東京国立博物館", who:"儒烏風亭らでん", venue:"東京国立博物館 平成館 大講堂", note:"2027年2月7日（日）開催。一部 開場11:30／開演12:00、二部 開場14:30／開演15:00。チケットは抽選で、申込は2026年12月28日22:00に開始。イベントチケットとは別に東京国立博物館への入場チケットが必要。", src:"https://cover-corp.com/news/detail/20261228-01", srcLabel:"公式発表（カバー株式会社）" }
       ];
 
       var feedEl = document.getElementById("feed");
